@@ -1,0 +1,31 @@
+{
+  "name": "openclaw-browser-mcp",
+  "version": "1.0.0",
+  "description": "OpenClaw skill: MCP server exposing persistent Chromium profiles + reusable skills",
+  "main": "dist/index.js",
+  "bin": {
+    "openclaw-browser-mcp": "bin/openclaw-browser-mcp"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "test": "npx playwright install chromium && npx ts-node examples/skills/example/httpbin_persistence.ts"
+  },
+  "keywords": ["openclaw", "mcp", "browser", "playwright", "chromium"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "playwright": "^1.50.0",
+    "zod": "^3.23.8",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
