@@ -1,5 +1,5 @@
 {
-  "name": "openclaw-browser-mcp",
+  "name": "@kapitecsoluciones/openclaw-browser-mcp",
   "version": "1.0.0",
   "description": "OpenClaw skill: MCP server exposing persistent Chromium profiles + reusable skills",
   "main": "dist/index.js",
@@ -12,7 +12,13 @@
     "dev": "tsc --watch",
     "test": "npx playwright install chromium && npx ts-node examples/skills/example/httpbin_persistence.ts"
   },
-  "keywords": ["openclaw", "mcp", "browser", "playwright", "chromium"],
+  "keywords": [
+    "openclaw",
+    "mcp",
+    "browser",
+    "playwright",
+    "chromium"
+  ],
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
@@ -27,5 +33,12 @@
   },
   "engines": {
     "node": ">=20.0.0"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kapitecsoluciones/openclaw-browser-mcp.git"
   }
 }
