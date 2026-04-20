@@ -26,6 +26,20 @@ OpenClaw bots run in Docker containers that get recreated. Without persistent br
 | `run_skill` | Execute a reusable skill from `/data/skills/<profile_id>/` |
 | `list_skills` | List available skills for a profile |
 
+## Installation
+
+Install directly from GitHub (no npm publish required):
+
+```bash
+npm install github:kapitecsoluciones/openclaw-browser-mcp
+```
+
+Or pin to a specific commit/tag:
+
+```bash
+npm install github:kapitecsoluciones/openclaw-browser-mcp#v1.0.0
+```
+
 ## Quick Start
 
 ```bash
